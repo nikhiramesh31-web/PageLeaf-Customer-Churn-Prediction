@@ -8,6 +8,33 @@ The goal is to identify customers who are likely to discontinue their subscripti
 
 This project demonstrates a complete machine learning workflow, including data exploration, preprocessing, model building, model comparison, hyperparameter tuning, explainability, and fairness analysis.
 
+
+## Project Notebooks
+
+### 1. Data Exploration and Baseline
+[01_Data_Exploration_and_Baseline.ipynb](01_Data_Exploration_and_Baseline.ipynb)
+
+Dataset exploration, data preprocessing, and baseline model development.
+
+### 2. Model Comparison and Tuning
+[02_Model_Comparison_and_Tuning.ipynb](02_Model_Comparison_and_Tuning.ipynb)
+
+Comparing machine learning models and performing hyperparameter tuning.
+
+### 3. Explainability and Fairness
+[03_Explainability_Fairness.ipynb](03_Explainability_Fairness.ipynb)
+
+Understanding feature importance, individual predictions, and fairness across customer groups.
+
+## Model Performance
+
+- **Selected Model:** Logistic Regression
+- **Accuracy:** 75.62%
+- **Precision:** 62.50%
+- **Recall:** 51.02%
+- **F1-Score:** 56.18%
+- **ROC-AUC:** 78.25%
+
 ## Objectives
 
 - Explore and understand customer churn data.
