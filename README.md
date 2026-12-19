@@ -100,16 +100,14 @@ Additional activities:
 
 ## Repository Structure
 
-```text
 PageLeaf-Customer-Churn-Prediction/
 │
 ├── 01_Data_Exploration_and_Baseline.ipynb
 ├── 02_Model_Comparison_and_Tuning.ipynb
 ├── 03_Explainability_Fairness.ipynb
-│
+├── subscription-churn-sample.csv
 ├── README.md
 └── requirements.txt
-```
 
 ## Installation and Usage
 
