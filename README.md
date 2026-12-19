@@ -39,6 +39,15 @@ Compared the following machine learning algorithms:
 - Decision Tree
 - Random Forest
 
+### Final Test Set Comparison
+
+| Model | Precision | Recall | F1-score | ROC-AUC |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.625 | 0.510 | 0.562 | 0.782 |
+| Tuned Random Forest | 0.600 | 0.184 | 0.281 | 0.776 |
+
+Logistic Regression was selected as the preferred model because it achieved higher recall, F1-score, and ROC-AUC than the tuned Random Forest on the test set. This makes it more suitable for identifying customers at risk of churn in this initial experiment.
+
 Additional activities:
 
 - Performed 5-fold Stratified Cross-Validation.
