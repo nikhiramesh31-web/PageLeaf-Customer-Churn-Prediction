@@ -49,12 +49,13 @@ Additional activities:
 
 ### Task 3 – Explainability and Fairness
 
-- Analyzed Logistic Regression coefficients.
-- Identified important features influencing churn predictions.
-- Applied Permutation Feature Importance.
+- Analyzed Logistic Regression coefficients to understand feature influence.
+- Identified important features associated with customer churn.
+- Visualized the top 10 influential features.
 - Evaluated model performance across different customer regions.
-- Compared group-wise precision, recall, and selection rates.
-- Documented fairness observations and recommendations.
+- Compared region-wise Precision, Recall, and F1-score.
+- Visualized churn detection recall across customer regions.
+- Documented potential fairness concerns and recommendations.
 
 ## Key Results
 
