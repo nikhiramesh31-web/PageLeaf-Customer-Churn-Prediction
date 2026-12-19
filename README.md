@@ -137,7 +137,9 @@ Open the notebooks using Jupyter Notebook or Google Colab and execute the cells 
 
 The project uses a sample customer subscription dataset created for educational and machine learning practice purposes.
 
-The dataset includes customer information such as:
+**Dataset file:** `subscription-churn-sample.csv`
+
+The dataset contains 800 customer records and 13 columns, including:
 
 - Subscription plan
 - Monthly fee
@@ -148,6 +150,23 @@ The dataset includes customer information such as:
 - Autopay status
 - Customer region
 - Churn status
+
+### Loading the Dataset
+
+After cloning the repository, load the CSV file using Pandas:
+
+```python
+import pandas as pd
+
+df = pd.read_csv('subscription-churn-sample.csv')
+
+print(df.shape)
+display(df.head())
+```
+
+Expected dataset shape: `(800, 13)`.
+
+The CSV file is included in this repository, so no separate dataset download is required.
 
 ## Disclaimer
 
